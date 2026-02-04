@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report / Refund | Hampton University Transit</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<div class="container">
+    <div class="page-header">
+        <div class="badge">Report & Refund</div>
+        <h1>Report an Issue</h1>
+        <p class="page-subtitle">Submit service feedback, request refunds, and track resolution status.</p>
+    </div>
+    <div class="page-content">
+        <div class="card">
+            <div class="form-grid">
+                <label class="input">
+                    Trip ID
+                    <input type="text" placeholder="HU-2024-00452">
+                </label>
+                <label class="input">
+                    Issue type
+                    <select>
+                        <option>Delayed arrival</option>
+                        <option>Missed pickup</option>
+                        <option>Accessibility issue</option>
+                        <option>Other</option>
+                    </select>
+                </label>
+                <label class="input">
+                    Preferred resolution
+                    <select>
+                        <option>Refund to wallet</option>
+                        <option>Ride credit</option>
+                        <option>Operator follow-up</option>
+                    </select>
+                </label>
+                <label class="input">
+                    Details
+                    <textarea rows="4" placeholder="Share what happened and how we can help."></textarea>
+                </label>
+            </div>
+            <div class="button-row">
+                <button>Submit Report</button>
+                <button class="secondary">Check Status</button>
+            </div>
+        </div>
+        <div class="grid" style="margin-top:20px;">
+            <div class="card">
+                <h3>Open Requests</h3>
+                <ul>
+                    <li>#RH-1023 · In Review</li>
+                    <li>#RH-1011 · Credit issued</li>
+                    <li>#RH-1008 · Awaiting details</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Refund Policies</h3>
+                <ul>
+                    <li>Automatic refunds for cancelations within 30 min</li>
+                    <li>Credits issued within 2 business days</li>
+                    <li>Escalations handled by Transit Ops</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
